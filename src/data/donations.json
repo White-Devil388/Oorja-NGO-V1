@@ -1,0 +1,35 @@
+[
+  {
+    "id": "SAMPLE-001",
+    "date": "2026-11-12",
+    "donorName": "[Sample Donor Name]",
+    "campaignId": "camp-rural-wellness",
+    "campaign": "Village Preventive Health Camp Series",
+    "frequency": "One-time",
+    "amount": 2500,
+    "method": "UPI",
+    "status": "SAMPLE"
+  },
+  {
+    "id": "SAMPLE-002",
+    "date": "2026-10-04",
+    "donorName": "[Sample Donor Name]",
+    "campaignId": "camp-maternal-care",
+    "campaign": "Women & Child Nutrition Kits",
+    "frequency": "Monthly",
+    "amount": 1000,
+    "method": "Card",
+    "status": "SAMPLE"
+  },
+  {
+    "id": "SAMPLE-003",
+    "date": "2026-09-18",
+    "donorName": "[Sample Donor Name]",
+    "campaignId": "camp-green-healing",
+    "campaign": "Community Herbal & Native Sapling Drive",
+    "frequency": "One-time",
+    "amount": 500,
+    "method": "Net Banking",
+    "status": "SAMPLE"
+  }
+]

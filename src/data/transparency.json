@@ -1,0 +1,62 @@
+[
+  {
+    "id": "doc-reg",
+    "titleEn": "Foundation Registration Certificate",
+    "titleHi": "संस्था पंजीकरण प्रमाणपत्र",
+    "refNo": "[Registration No.]",
+    "status": "Placeholder",
+    "year": "[Year]",
+    "summaryEn": "Official trust/society/Section 8 registration certificate. Upload verified PDF after backend setup.",
+    "summaryHi": "आधिकारिक पंजीकरण प्रमाणपत्र। सत्यापित PDF बाद में जोड़ी जाएगी।"
+  },
+  {
+    "id": "doc-12a",
+    "titleEn": "12A Registration Certificate",
+    "titleHi": "12A पंजीकरण प्रमाणपत्र",
+    "refNo": "[12A No.]",
+    "status": "Placeholder",
+    "year": "[Validity Year]",
+    "summaryEn": "Income tax exemption registration for charitable foundations.",
+    "summaryHi": "धर्मार्थ संस्था के लिए आयकर छूट पंजीकरण।"
+  },
+  {
+    "id": "doc-80g",
+    "titleEn": "80G Tax Exemption Certificate",
+    "titleHi": "80G कर छूट प्रमाणपत्र",
+    "refNo": "[80G No.]",
+    "status": "Placeholder",
+    "year": "[Validity Year]",
+    "summaryEn": "Enables eligible donors to claim tax deductions once verified certificate is uploaded.",
+    "summaryHi": "सत्यापित प्रमाणपत्र अपलोड होने के बाद पात्र दानदाताओं के लिए कर छूट।"
+  },
+  {
+    "id": "doc-pan",
+    "titleEn": "Foundation PAN Card",
+    "titleHi": "संस्था PAN कार्ड",
+    "refNo": "[PAN No.]",
+    "status": "Placeholder",
+    "year": "[Year]",
+    "summaryEn": "Permanent Account Number reference document for institutional transparency.",
+    "summaryHi": "संस्थागत पारदर्शिता के लिए स्थायी खाता संख्या दस्तावेज़।"
+  },
+  {
+    "id": "doc-audit",
+    "titleEn": "Annual Audit Report",
+    "titleHi": "वार्षिक ऑडिट रिपोर्ट",
+    "refNo": "[Audit Ref. No.]",
+    "status": "Placeholder",
+    "year": "[FY YYYY-YY]",
+    "summaryEn": "Independent auditor statement and financial summary.",
+    "summaryHi": "स्वतंत्र लेखा परीक्षक विवरण और वित्तीय सारांश।"
+  },
+  {
+    "id": "doc-annual",
+    "titleEn": "Annual Impact Report",
+    "titleHi": "वार्षिक कार्य रिपोर्ट",
+    "refNo": "[Report Edition]",
+    "status": "Placeholder",
+    "year": "[FY YYYY-YY]",
+    "summaryEn": "Summary of community health programmes, learnings, and outreach milestones.",
+    "summaryHi": "सामुदायिक स्वास्थ्य कार्यक्रमों और उपलब्धियों का वार्षिक सारांश।"
+  }
+]

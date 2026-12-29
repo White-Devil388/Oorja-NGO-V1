@@ -1,0 +1,112 @@
+[
+  {
+    "id": "health-camps",
+    "slug": "health-camps",
+    "titleEn": "Health Camps",
+    "titleHi": "स्वास्थ्य शिविर",
+    "shortEn": "Preventive checkups, basic screening, and community referrals brought directly to villages and neighbourhoods.",
+    "shortHi": "गांवों और बस्तियों में निवारक जांच, बुनियादी परामर्श और स्वास्थ्य रेफरल की सीधी पहुंच।",
+    "descriptionEn": "Our village health camp initiative focuses on making primary screening calm, welcoming, and accessible. Each camp is structured around local participation, basic vitals monitoring, general consultation, and clear follow-up guidance.",
+    "descriptionHi": "हमारा ग्रामीण स्वास्थ्य शिविर अभियान प्राथमिक जांच को सहज, सम्मानजनक और सुलभ बनाने पर केंद्रित है। हर शिविर में स्थानीय सहभागिता, बुनियादी जांच, सामान्य परामर्श और स्पष्ट फॉलो-अप मार्गदर्शन शामिल रहता है।",
+    "highlightsEn": [
+      "General health checkup desks and basic vitals",
+      "Community awareness corner alongside screening",
+      "Local volunteer coordination and referrals"
+    ],
+    "highlightsHi": [
+      "सामान्य स्वास्थ्य जांच और बुनियादी परीक्षण",
+      "जांच के साथ स्वास्थ्य जागरूकता कोना",
+      "स्थानीय स्वयंसेवक समन्वय और रेफरल मार्गदर्शन"
+    ],
+    "color": "#4C9A5B",
+    "accent": "#F59E0B"
+  },
+  {
+    "id": "health-awareness",
+    "slug": "health-awareness",
+    "titleEn": "Health Awareness",
+    "titleHi": "स्वास्थ्य जागरूकता",
+    "shortEn": "Open, stigma-free conversations on hygiene, nutrition, seasonal care, and preventive habits.",
+    "shortHi": "स्वच्छता, पोषण, मौसमी देखभाल और निवारक आदतों पर खुले व संवेदनशील संवाद।",
+    "descriptionEn": "Awareness is the first seed of lasting health. Through illustrated pamphlets, community circles, and school sessions, we share simple, science-informed habits that families can adopt right away.",
+    "descriptionHi": "जागरूकता स्थायी स्वास्थ्य का पहला बीज है। सचित्र पुस्तिकाओं, सामुदायिक संवादों और विद्यालय सत्रों के माध्यम से हम सरल और उपयोगी आदतें साझा करते हैं।",
+    "highlightsEn": [
+      "Nutrition and clean water workshops",
+      "Seasonal illness prevention and hygiene habits",
+      "Mental wellbeing and stress-care circles"
+    ],
+    "highlightsHi": [
+      "पोषण और स्वच्छ जल कार्यशालाएं",
+      "मौसमी बीमारियों की रोकथाम और स्वच्छता",
+      "मानसिक स्वास्थ्य और तनाव प्रबंधन संवाद"
+    ],
+    "color": "#E8622C",
+    "accent": "#FDE68A"
+  },
+  {
+    "id": "women-child-health",
+    "slug": "women-child-health",
+    "titleEn": "Women & Child Health",
+    "titleHi": "महिला एवं बाल स्वास्थ्य",
+    "shortEn": "Respectful support for maternal wellbeing, adolescent awareness, and early childhood nutrition.",
+    "shortHi": "मातृ स्वास्थ्य, किशोर जागरूकता और प्रारंभिक बाल पोषण के लिए सम्मानजनक सहयोग।",
+    "descriptionEn": "When mothers and children are supported with care and clarity, entire families grow stronger. This pillar focuses on menstrual hygiene awareness, balanced nutrition guidance, and supportive check-in sessions.",
+    "descriptionHi": "जब माताओं और बच्चों को संवेदनशील देखभाल और सही जानकारी मिलती है, तो पूरा परिवार मजबूत होता है। यह क्षेत्र मासिक धर्म स्वच्छता, संतुलित पोषण और परामर्श पर केंद्रित है।",
+    "highlightsEn": [
+      "Menstrual hygiene and dignity workshops",
+      "Maternal and early childhood nutrition guidance",
+      "Safe community support circles for mothers"
+    ],
+    "highlightsHi": [
+      "मासिक धर्म स्वच्छता और सम्मान कार्यशालाएं",
+      "मातृ एवं बाल पोषण मार्गदर्शन",
+      "माताओं के लिए सहयोगी सामुदायिक समूह"
+    ],
+    "color": "#0F3D2E",
+    "accent": "#F59E0B"
+  },
+  {
+    "id": "ayurvedic-herbal",
+    "slug": "ayurvedic-herbal",
+    "titleEn": "Ayurvedic / Herbal Wellness",
+    "titleHi": "आयुर्वेदिक / हर्बल जागरूकता",
+    "shortEn": "Responsible education about traditional plants like Tulsi, Neem, and Aloe alongside modern preventive care.",
+    "shortHi": "आधुनिक निवारक देखभाल के साथ तुलसी, नीम और एलोवेरा जैसे पारंपरिक पौधों की सही जानकारी।",
+    "descriptionEn": "We preserve traditional Indian wellness wisdom with balance and clarity—encouraging home herbal gardens and informed everyday practices while always respecting qualified medical advice for illness.",
+    "descriptionHi": "हम पारंपरिक भारतीय स्वास्थ्य ज्ञान को संतुलन और स्पष्टता के साथ आगे बढ़ाते हैं—घरेलू औषधीय पौधों को प्रोत्साहन देते हुए, बीमारी में चिकित्सकीय सलाह का सम्मान करते हैं।",
+    "highlightsEn": [
+      "Tulsi, Neem, and Aloe vera educational drives",
+      "Kitchen herbal garden awareness sessions",
+      "Balanced guidance alongside modern healthcare"
+    ],
+    "highlightsHi": [
+      "तुलसी, नीम और एलोवेरा जागरूकता अभियान",
+      "घरेलू हर्बल वाटिका मार्गदर्शन सत्र",
+      "आधुनिक चिकित्सा के साथ संतुलित जानकारी"
+    ],
+    "color": "#4C9A5B",
+    "accent": "#74BC80"
+  },
+  {
+    "id": "plantation",
+    "slug": "plantation",
+    "titleEn": "Plantation for Health",
+    "titleHi": "स्वास्थ्य के लिए वृक्षारोपण",
+    "shortEn": "Native sapling drives linking cleaner air, shaded spaces, and thriving community health.",
+    "shortHi": "स्वच्छ हवा, छायादार वातावरण और बेहतर सामुदायिक स्वास्थ्य के लिए देसी पौधों का रोपण।",
+    "descriptionEn": "Healthy ecosystems nurture healthy people. Our plantation drives pair native and medicinal saplings with local care plans so every tree is tended as it grows.",
+    "descriptionHi": "स्वस्थ पर्यावरण ही स्वस्थ समाज की नींव है। हमारे वृक्षारोपण अभियानों में देसी और औषधीय पौधों के साथ उनकी देखभाल की स्थानीय योजना भी जोड़ी जाती है।",
+    "highlightsEn": [
+      "Native and medicinal sapling distribution",
+      "School and community green-patch initiatives",
+      "Shared stewardship for watering and care"
+    ],
+    "highlightsHi": [
+      "देसी और औषधीय पौधों का वितरण",
+      "विद्यालयों और समुदायों में हरित पहल",
+      "सिंचाई और देखभाल की साझा जिम्मेदारी"
+    ],
+    "color": "#2E7D4A",
+    "accent": "#F59E0B"
+  }
+]

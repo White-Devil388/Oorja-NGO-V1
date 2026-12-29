@@ -1,0 +1,13 @@
+Create 4 separate semi-realistic PBR .glb assets (Y-up, no floor, no background, max 1K textures):
+
+1. seed.glb (2k-6k tris, center pivot)
+Organic teardrop plant seed glowing warm golden marigold (#F59E0B), translucent amber shell with subtle veins, warm inner glow core, smooth PBR.
+
+2. tree.glb (12k-20k tris, bottom-center pivot)
+Lush Indian banyan/neem shade tree, curving textured bark trunk, flared roots, 5-6 spreading branches, rounded canopy of layered green leaf clusters (#4C9A5B, #2E7D4A, #74BC80), PBR bark & leaves.
+
+3. camp-tent.glb (8k-14k tris, bottom-center pivot)
+Village health camp canopy tent, cream canvas (#FFF8EC) with forest green trim (#0F3D2E), open front, saffron medical cross (#E8622C) on front flap, small white first-aid kit beside entrance, woven fabric PBR.
+
+4. herbs.glb (6k-12k tris, bottom-center pivot)
+Ayurvedic cluster: grey stone mortar and pestle surrounded by fresh green Tulsi plant, small Aloe vera rosette, and Neem sprig, organic stone & leaf PBR.

@@ -1,0 +1,56 @@
+[
+  {
+    "id": "gal-1",
+    "titleEn": "Sunrise Seed Scene (3D Preview)",
+    "titleHi": "सूर्योदय बीज दृश्य (3D प्रीव्यू)",
+    "category": "concept",
+    "image": "/images/plantation.jpg",
+    "captionEn": "Visual motif for Beej se Oorja — hopeful light rising across green hills.",
+    "palette": ["#0F3D2E", "#4C9A5B", "#F59E0B"]
+  },
+  {
+    "id": "gal-2",
+    "titleEn": "Community Health Camp Desk",
+    "titleHi": "सामुदायिक स्वास्थ्य शिविर",
+    "category": "health-camps",
+    "image": "/images/health-camps.jpg",
+    "captionEn": "Illustrated preview — replace with verified field photograph when available.",
+    "palette": ["#1A5441", "#74BC80", "#FFF8EC"]
+  },
+  {
+    "id": "gal-3",
+    "titleEn": "Health Awareness Circle",
+    "titleHi": "स्वास्थ्य जागरूकता संवाद",
+    "category": "health-awareness",
+    "image": "/images/health-awareness.jpg",
+    "captionEn": "Illustrated preview — replace with verified photograph of awareness session.",
+    "palette": ["#E8622C", "#F59E0B", "#FFF8EC"]
+  },
+  {
+    "id": "gal-4",
+    "titleEn": "Women & Child Care Session",
+    "titleHi": "महिला एवं बाल स्वास्थ्य सत्र",
+    "category": "women-child-health",
+    "image": "/images/women-child.jpg",
+    "captionEn": "Illustrated preview — replace with verified photograph (with consent).",
+    "palette": ["#0F3D2E", "#F59E0B", "#FDE68A"]
+  },
+  {
+    "id": "gal-5",
+    "titleEn": "Herbal Saplings: Tulsi, Neem & Aloe",
+    "titleHi": "औषधीय पौधे: तुलसी, नीम व एलोवेरा",
+    "category": "ayurvedic-herbal",
+    "image": "/images/ayurvedic-herbal.jpg",
+    "captionEn": "Illustrated preview — replace with verified herbal garden photograph.",
+    "palette": ["#4C9A5B", "#0F3D2E", "#74BC80"]
+  },
+  {
+    "id": "gal-6",
+    "titleEn": "Plantation for Health Drive",
+    "titleHi": "स्वास्थ्य के लिए वृक्षारोपण",
+    "category": "plantation",
+    "image": "/images/plantation.jpg",
+    "captionEn": "Illustrated preview — replace with verified sapling drive photograph.",
+    "palette": ["#2E7D4A", "#74BC80", "#F59E0B"]
+  }
+]

@@ -1,0 +1,34 @@
+[
+  {
+    "id": "dir-1",
+    "name": "[Director Name]",
+    "roleEn": "Founder & Managing Trustee",
+    "roleHi": "संस्थापक एवं प्रबंध न्यासी",
+    "bioEn": "[Add verified biography and area of service for this board member.]",
+    "bioHi": "[इस निदेशक/न्यासी का सत्यापित परिचय और सेवा क्षेत्र यहां जोड़ें।]"
+  },
+  {
+    "id": "dir-2",
+    "name": "[Director Name]",
+    "roleEn": "Co-Founder & Programme Lead",
+    "roleHi": "सह-संस्थापक एवं कार्यक्रम प्रमुख",
+    "bioEn": "[Add verified biography and area of service for this board member.]",
+    "bioHi": "[इस निदेशक/न्यासी का सत्यापित परिचय और सेवा क्षेत्र यहां जोड़ें।]"
+  },
+  {
+    "id": "dir-3",
+    "name": "[Director Name]",
+    "roleEn": "Secretary / Governance Lead",
+    "roleHi": "सचिव / प्रशासन प्रमुख",
+    "bioEn": "[Add verified biography and area of service for this board member.]",
+    "bioHi": "[इस निदेशक/न्यासी का सत्यापित परिचय और सेवा क्षेत्र यहां जोड़ें।]"
+  },
+  {
+    "id": "dir-4",
+    "name": "[Medical Advisor Name]",
+    "roleEn": "Community Health Advisor",
+    "roleHi": "सामुदायिक स्वास्थ्य सलाहकार",
+    "bioEn": "[Add verified credentials and role description once confirmed.]",
+    "bioHi": "[पुष्टि होने के बाद सत्यापित योग्यता और भूमिका विवरण यहां जोड़ें।]"
+  }
+]

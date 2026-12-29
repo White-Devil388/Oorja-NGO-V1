@@ -1,0 +1,38 @@
+[
+  {
+    "id": "blog-1",
+    "titleEn": "Why Preventive Health Starts with Calm Conversations",
+    "titleHi": "निवारक स्वास्थ्य की शुरुआत सहज संवाद से क्यों होती है",
+    "date": "[DD Month YYYY]",
+    "author": "[Author Name]",
+    "readTime": "4 min read",
+    "category": "Health Awareness",
+    "image": "/images/health-awareness.jpg",
+    "summaryEn": "Small, repeatable habits—clean water, regular screening, and open family conversations—lay the foundation for lifelong wellbeing.",
+    "bodyEn": "This is a placeholder article demonstrating the blog detail layout. Replace with reviewed health education articles authored by qualified contributors.\n\nPreventive healthcare thrives when people feel heard rather than rushed. Community circles allow families to ask everyday questions about seasonal care, nutrition, and hygiene without hesitation.\n\nAlways consult a licensed healthcare professional for diagnosis or medical treatment."
+  },
+  {
+    "id": "blog-2",
+    "titleEn": "Creating a Simple Herbal Corner at Home",
+    "titleHi": "घर में एक सरल हर्बल वाटिका कैसे बनाएं",
+    "date": "[DD Month YYYY]",
+    "author": "[Author Name]",
+    "readTime": "3 min read",
+    "category": "Ayurvedic / Herbal",
+    "image": "/images/ayurvedic-herbal.jpg",
+    "summaryEn": "An educational look at Tulsi, Neem, and Aloe vera as everyday plants alongside responsible medical care.",
+    "bodyEn": "Placeholder educational guide showing article formatting and bilingual headings.\n\nPlants like Tulsi and Aloe vera are easy to nurture in small spaces and help families stay connected to nature. Traditional wellness knowledge works best when paired with clean living and timely modern medical advice."
+  },
+  {
+    "id": "blog-3",
+    "titleEn": "Trees, Shade, and Community Wellbeing",
+    "titleHi": "वृक्ष, छाया और सामुदायिक स्वास्थ्य का संबंध",
+    "date": "[DD Month YYYY]",
+    "author": "[Author Name]",
+    "readTime": "5 min read",
+    "category": "Plantation",
+    "image": "/images/plantation.jpg",
+    "summaryEn": "How planting native trees creates cooler, calmer, and cleaner spaces where children and elders gather.",
+    "bodyEn": "Placeholder blog article. Replace with real stories and photographs from Oorja plantation drives once available.\n\nWhen communities care for saplings together, the act of planting becomes a shared commitment to future generations."
+  }
+]

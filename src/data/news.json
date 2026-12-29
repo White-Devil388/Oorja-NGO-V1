@@ -1,0 +1,38 @@
+[
+  {
+    "id": "news-1",
+    "titleEn": "Upcoming Community Health Camp Announcement",
+    "titleHi": "आगामी सामुदायिक स्वास्थ्य शिविर की सूचना",
+    "date": "[DD Month YYYY]",
+    "type": "Event",
+    "image": "/images/health-camps.jpg",
+    "location": "[Venue / Village Name]",
+    "summaryEn": "Placeholder announcement for your next preventive health camp and volunteer briefing.",
+    "summaryHi": "आगामी निवारक स्वास्थ्य शिविर और स्वयंसेवक बैठक के लिए नमूना सूचना।",
+    "bodyEn": "Use this template to publish camp dates, timings, screening desks, and registration links. No real event details have been invented."
+  },
+  {
+    "id": "news-2",
+    "titleEn": "Seasonal Wellness & Hygiene Awareness Week",
+    "titleHi": "मौसमी स्वास्थ्य एवं स्वच्छता जागरूकता सप्ताह",
+    "date": "[DD Month YYYY]",
+    "type": "News",
+    "image": "/images/health-awareness.jpg",
+    "location": "[District / School Placeholder]",
+    "summaryEn": "Placeholder news item highlighting upcoming school and community awareness sessions.",
+    "summaryHi": "आगामी विद्यालय और सामुदायिक जागरूकता सत्रों के लिए नमूना समाचार।",
+    "bodyEn": "Replace with verified photographs, event summaries, and quotes from community coordinators after each programme."
+  },
+  {
+    "id": "news-3",
+    "titleEn": "Green Healing: Native Sapling Drive Kickoff",
+    "titleHi": "हरित स्वास्थ्य: देसी पौधारोपण अभियान की शुरुआत",
+    "date": "[DD Month YYYY]",
+    "type": "Drive",
+    "image": "/images/plantation.jpg",
+    "location": "[Location Placeholder]",
+    "summaryEn": "Placeholder notice for coordinating native and herbal sapling distribution with local partners.",
+    "summaryHi": "स्थानीय सहयोगियों के साथ देसी व औषधीय पौधों के वितरण की नमूना सूचना।",
+    "bodyEn": "Details about participating schools, sapling species, and watering schedules will be updated from the foundation CMS/backend."
+  }
+]

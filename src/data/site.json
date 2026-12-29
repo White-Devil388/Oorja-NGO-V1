@@ -1,0 +1,27 @@
+{
+  "name": "Oorja Health Care Foundation",
+  "taglineEn": "Sehat ki Oorja, har ghar tak",
+  "taglineHi": "सेहत की ऊर्जा, हर घर तक",
+  "conceptEn": "Beej se Oorja",
+  "conceptHi": "बीज से ऊर्जा",
+  "registrationNo": "[Registration No.]",
+  "darpanId": "[NITI Darpan ID]",
+  "reg12A": "[12A No.]",
+  "reg80G": "[80G No.]",
+  "pan": "[PAN No.]",
+  "fcraEnabled": false,
+  "fcraStatus": "[FCRA Status — Pending confirmation]",
+  "email": "[Email Address]",
+  "phone": "[Phone]",
+  "whatsappNumber": "910000000000",
+  "whatsappDisplay": "[WhatsApp Number]",
+  "address": "[Street Address, City, State, PIN Code]",
+  "mapEmbedUrl": "https://www.openstreetmap.org/export/embed.html?bbox=77.15%2C28.55%2C77.30%2C28.68&layer=mapnik",
+  "mapNote": "[Replace with verified Google Map embed URL]",
+  "social": {
+    "instagram": "#",
+    "facebook": "#",
+    "youtube": "#",
+    "linkedin": "#"
+  }
+}
