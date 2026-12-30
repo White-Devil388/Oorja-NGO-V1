@@ -14,14 +14,12 @@ import {
   Trees,
   FileText,
   Users,
-  SkipForward,
 } from 'lucide-react';
 import { useExperience } from '../hooks/useCapabilities';
 import { usePageMeta } from '../hooks/usePageMeta';
 import { ErrorBoundary } from '../components/ErrorBoundary';
 import { Fallback2DScene } from '../components/Fallback2DScene';
 import { SeedLoader } from '../components/SeedLoader';
-import { TreeProgressIndicator } from '../components/TreeProgressIndicator';
 import { TiltCard } from '../components/TiltCard';
 import { MagneticButton } from '../components/MagneticButton';
 import { ProgressRing } from '../components/ProgressRing';
@@ -35,7 +33,7 @@ const donateAmounts = [500, 1000, 2500, 5000];
 export default function HomePage() {
   const { t, i18n } = useTranslation();
   const isHi = i18n.language === 'hi';
-  const { use3D, isMobile, prefersReducedMotion, skipAnimation, setSkipAnimation, hasWebGL } = useExperience();
+  const { use3D, isMobile, prefersReducedMotion, skipAnimation, hasWebGL } = useExperience();
 
   usePageMeta(
     'Beej se Oorja',
@@ -119,21 +117,6 @@ export default function HomePage() {
       {/* All scroll story content floats cleanly above the 3D scene */}
       <div className="relative z-10">
 
-      <TreeProgressIndicator progress={uiProgress} />
-
-      {hasWebGL && !prefersReducedMotion && (
-        <div className="fixed bottom-5 left-4 z-30 md:hidden">
-          <button
-            type="button"
-            onClick={() => setSkipAnimation(!skipAnimation)}
-            className="glass-card inline-flex items-center gap-1.5 rounded-full px-3 py-2 text-xs font-semibold text-forest shadow-md"
-          >
-            <SkipForward className="h-3.5 w-3.5" />
-            <span>{skipAnimation ? 'Enable 3D' : t('cta.skipAnimation')}</span>
-          </button>
-        </div>
-      )}
-
       {(prefersReducedMotion || !hasWebGL) && (
         <div className="mx-auto max-w-4xl px-4 pt-4 text-center">
           <span className="inline-flex rounded-full border border-forest/15 bg-cream/90 px-3 py-1 text-xs font-medium text-forest">
@@ -143,7 +126,7 @@ export default function HomePage() {
       )}
 
       {/* 1. HERO (extra compact so the glowing seed & sunrise shine clearly) */}
-      <section className="relative flex min-h-[82vh] items-center px-3.5 py-12 sm:min-h-[88vh] sm:px-6 sm:py-16 md:pl-20 lg:px-8 lg:pl-24">
+      <section className="relative flex min-h-[82vh] items-center px-3.5 py-12 sm:min-h-[88vh] sm:px-6 sm:py-16 md:px-6 lg:px-8">
         <div className="mx-auto w-full max-w-6xl">
           <div className="glass-card max-w-sm p-5 sm:max-w-[430px] sm:p-6">
             <motion.span
@@ -246,7 +229,7 @@ export default function HomePage() {
       </section>
 
       {/* 4. HEALTH CAMPS */}
-      <section className="flex min-h-[65vh] items-center px-3.5 py-14 sm:min-h-[70vh] sm:px-6 sm:py-20 md:pl-20 lg:px-8 lg:pl-24">
+      <section className="flex min-h-[65vh] items-center px-3.5 py-14 sm:min-h-[70vh] sm:px-6 sm:py-20 md:px-6 lg:px-8">
         <div className="mx-auto w-full max-w-6xl">
           <div className="glass-card max-w-md p-5 sm:max-w-[480px] sm:p-7">
             <span className="mb-3 inline-flex items-center gap-2 rounded-full bg-leaf/15 px-3 py-1 text-[11px] font-bold text-forest sm:text-xs">
@@ -270,7 +253,7 @@ export default function HomePage() {
       </section>
 
       {/* 5. HEALTH AWARENESS */}
-      <section className="flex min-h-[65vh] items-center px-3.5 py-14 sm:min-h-[70vh] sm:px-6 sm:py-20 md:pl-20 lg:px-8 lg:pl-24">
+      <section className="flex min-h-[65vh] items-center px-3.5 py-14 sm:min-h-[70vh] sm:px-6 sm:py-20 md:px-6 lg:px-8">
         <div className="mx-auto flex w-full max-w-6xl justify-end">
           <div className="glass-card max-w-md p-5 sm:max-w-[480px] sm:p-7">
             <span className="mb-3 inline-flex items-center gap-2 rounded-full bg-saffron/15 px-3 py-1 text-[11px] font-bold text-forest sm:text-xs">
@@ -299,7 +282,7 @@ export default function HomePage() {
       </section>
 
       {/* 6. WOMEN & CHILD HEALTH */}
-      <section className="flex min-h-[65vh] items-center px-3.5 py-14 sm:min-h-[70vh] sm:px-6 sm:py-20 md:pl-20 lg:px-8 lg:pl-24">
+      <section className="flex min-h-[65vh] items-center px-3.5 py-14 sm:min-h-[70vh] sm:px-6 sm:py-20 md:px-6 lg:px-8">
         <div className="mx-auto w-full max-w-6xl">
           <div className="glass-card max-w-md p-5 sm:max-w-[480px] sm:p-7">
             <span className="mb-3 inline-flex items-center gap-2 rounded-full bg-marigold/20 px-3 py-1 text-[11px] font-bold text-forest sm:text-xs">
@@ -318,7 +301,7 @@ export default function HomePage() {
       </section>
 
       {/* 7. AYURVEDIC / HERBAL */}
-      <section className="flex min-h-[65vh] items-center px-3.5 py-14 sm:min-h-[70vh] sm:px-6 sm:py-20 md:pl-20 lg:px-8 lg:pl-24">
+      <section className="flex min-h-[65vh] items-center px-3.5 py-14 sm:min-h-[70vh] sm:px-6 sm:py-20 md:px-6 lg:px-8">
         <div className="mx-auto flex w-full max-w-6xl justify-end">
           <div className="glass-card max-w-md p-5 sm:max-w-[480px] sm:p-7">
             <span className="mb-3 inline-flex items-center gap-2 rounded-full bg-leaf/15 px-3 py-1 text-[11px] font-bold text-forest sm:text-xs">
@@ -344,7 +327,7 @@ export default function HomePage() {
       </section>
 
       {/* 8. PLANTATION FOR HEALTH */}
-      <section className="flex min-h-[65vh] items-center px-3.5 py-14 sm:min-h-[70vh] sm:px-6 sm:py-20 md:pl-20 lg:px-8 lg:pl-24">
+      <section className="flex min-h-[65vh] items-center px-3.5 py-14 sm:min-h-[70vh] sm:px-6 sm:py-20 md:px-6 lg:px-8">
         <div className="mx-auto w-full max-w-6xl">
           <div className="glass-card max-w-md p-5 sm:max-w-[480px] sm:p-7">
             <span className="mb-3 inline-flex items-center gap-2 rounded-full bg-forest/10 px-3 py-1 text-[11px] font-bold text-forest sm:text-xs">
@@ -363,7 +346,7 @@ export default function HomePage() {
       </section>
 
       {/* 9. CAMPAIGNS */}
-      <section className="px-3.5 py-14 sm:px-6 sm:py-20 md:pl-20 lg:px-8 lg:pl-24">
+      <section className="px-3.5 py-14 sm:px-6 sm:py-20 md:px-6 lg:px-8">
         <div className="mx-auto max-w-6xl">
           <div className="glass-card mb-8 flex flex-col justify-between gap-4 p-6 sm:flex-row sm:items-end sm:p-8">
             <div>
